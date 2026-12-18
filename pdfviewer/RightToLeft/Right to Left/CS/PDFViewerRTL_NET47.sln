@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PDFViewerRTL_NET47", "PDFViewerRTL_NET47.csproj", "{134d2a0b-b993-41bb-aa59-dff1d9946a7e}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{134d2a0b-b993-41bb-aa59-dff1d9946a7e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{134d2a0b-b993-41bb-aa59-dff1d9946a7e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{134d2a0b-b993-41bb-aa59-dff1d9946a7e}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{134d2a0b-b993-41bb-aa59-dff1d9946a7e}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

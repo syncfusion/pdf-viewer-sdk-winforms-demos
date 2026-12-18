@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SuccinitySeries_NET47", "SuccinitySeries_NET47.csproj", "{adcb4a66-baa7-49b1-a513-ddf4ebbb2cbb}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{adcb4a66-baa7-49b1-a513-ddf4ebbb2cbb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{adcb4a66-baa7-49b1-a513-ddf4ebbb2cbb}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{adcb4a66-baa7-49b1-a513-ddf4ebbb2cbb}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{adcb4a66-baa7-49b1-a513-ddf4ebbb2cbb}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
